@@ -11,7 +11,7 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with ...
 
 -->
-Hello, my name is Yash Sharma. I am pursuing my B.Tech in Computer Science with a specialization in CCVT from the University of Petroleum and Energy Studies, Dehradun, with a CGPA of 7.51. I have a strong academic foundation, supported by consistent performance in school with 94.8% in secondary and 90% in higher secondary education.
+Hello, my name is Yash Sharma. I am pursuing my B.Tech in Computer Science with a specialization in CCVT from the University of Petroleum and Energy Studies, Dehradun, with a CGPA of 7.72. I have a strong academic foundation, supported by consistent performance in school with 94.8% in secondary and 90% in higher secondary education.
 
 During my academic journey, I developed a deep interest in cloud computing, DevOps, and full-stack development, which led me to work on several technical projects and internships. I’ve gained hands-on experience through roles at Deloitte, IBM, and Sentientia AI, where I contributed to real-world projects involving AWS cloud services, application deployment, and system migration.
 
